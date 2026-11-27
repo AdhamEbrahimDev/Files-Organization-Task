@@ -1,0 +1,6 @@
+# depslib dependency file v1.0
+1795787565 source:c:\users\mega\desktop\file_organization_task\task2\main.cpp
+	<iostream>
+	<fstream>
+	<string>
+
